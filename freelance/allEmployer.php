@@ -77,12 +77,12 @@ if(isset($_POST["s_email"])){
 				<span class="icon-bar"></span>
 				<span class="icon-bar"></span>
 			</button>
-			<a href="index.php" class="navbar-brand">Remote Projects info@kenstate.co.ke Tel/ WhatsApp +254724052417</a>
+			<a href="index.php" class="navbar-brand">Uasin Gishu Remote & Foreign Jobs Portal info@kenstate.co.ke Tel/ WhatsApp +254710646464</a>
 		</div>
 		<div class="collapse navbar-collapse" id="navbar-collapse">
 			<ul class="nav navbar-nav navbar-right">
 				<li><a href="allJob.php">All Projects</a></li>
-				<li><a href="allFreelancer.php">Freelancers</a></li>
+				<li><a href="allFreelancer.php">Talent</a></li>
 				<li><a href="allEmployer.php">Employers</a></li>
 				<li class="dropdown" style="background:#000;padding:0 20px 0 20px;">
 			        <a class="dropdown-toggle" data-toggle="dropdown" href="#"><span class="glyphicon glyphicon-user"></span> <?php echo $username; ?>
@@ -204,18 +204,18 @@ if(isset($_POST["s_email"])){
 			<h3>Links</h3>
 			<p><a href="index.php">Home</a></p>
 			<p><a href="allJob.php">All jobs</a></p>
-			<p><a href="allFreelancer.php">Freelancers</a></p>
+			<p><a href="allFreelancer.php">Talent</a></p>
 			<p><a href="allEmployer.php">Employers</a></p>
 		</div>
 		<div class="col-lg-3">
 			<h3>About</h3>
-			<p>We list Remote Jobs and Projects Worldwide</p>
-			<p>Software Projects & Digital Works</p>
+			<p>Uasin Gishu remote and foreign jobs portal</p>
+			<p>Register and apply for the jobs</p>
 			<p>&copy 2025</p>
 		</div>
 		<div class="col-lg-3">
 			<h3>Contacts</h3>
-			<p>sales@kenstate.co.ke</p>
+			<p>info@uasingishu.co.ke</p>
 			<p>Tel / Whatsapp +254 724 052 417 </p>
 			<p>&copy 2025</p>
 		</div>

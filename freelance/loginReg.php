@@ -5,7 +5,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<title>Remote Projects info@kenstate.co.ke Tel/ WhatsApp +254724052417</title>
+	<title>Uasin Gishu Remote & Foreign Jobs Portal info@kenstate.co.ke Tel/ WhatsApp +254710646464</title>
 	<meta charset="utf-8">
   	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
@@ -32,7 +32,7 @@
 				<span class="icon-bar"></span>
 				<span class="icon-bar"></span>
 			</button>
-			<a href="index.php" class="navbar-brand">Remote Projects info@kenstate.co.ke Tel/ WhatsApp +254724052417</a>
+			<a href="index.php" class="navbar-brand">Uasin Gishu Remote & Foreign Jobs Portal info@kenstate.co.ke Tel/ WhatsApp +254710646464</a>
 		</div>
 		<div class="collapse navbar-collapse" id="navbar-collapse">
 			<a href="loginReg.php" class="btn btn-info navbar-btn navbar-right" data-toggle="modal" data-target="#registerModal">Register</a>
@@ -75,7 +75,7 @@
                     <div class="col-sm-5">
                         <div class="radio">
                             <label>
-                                <input type="radio" name="usertype" value="freelancer" /> Freelancer
+                                <input type="radio" name="usertype" value="talent" /> Talent
                             </label>
                         </div>
                         <div class="radio">
@@ -185,7 +185,7 @@
                     <div class="col-sm-5">
                         <div class="radio">
                             <label>
-                                <input type="radio" name="usertype" value="freelancer" /> Freelancer
+                                <input type="radio" name="usertype" value="talent" /> Talent
                             </label>
                         </div>
                         <div class="radio">
@@ -220,15 +220,15 @@
         </div>
         <div class="col-lg-3">
             <h3>About</h3>
-            <p>We list Remote Jobs and Projects Worldwide</p>
-            <p>Software Projects & Digital Works</p>
+            <p>Uasin Gishu remote and foreign jobs portal</p>
+            <p>Register and apply for the jobs</p>
             <p>&copy 2025</p>
         </div>
         <div class="col-lg-3">
             <h3>Contacts</h3>
-            <p>sales@kenstate.co.ke</p>
+            <p>info@uasingishu.co.ke</p>
             <p>Tel / Whatsapp +254 724 052 417 </p>
-            <p>Offices Westlands Nairobi , Eldoret CBD Kenya</p>
+            <p>County HQ Eldoret Kenya</p>
         </div>
         <div class="col-lg-3">
             <h3>Social Contact</h3>

@@ -95,10 +95,10 @@ CREATE TABLE `freelancer` (
 
 INSERT INTO `freelancer` (`username`, `password`, `Name`, `email`, `contact_no`, `address`, `Expertise`, `enrollmentdate`, `prof_title`, `profile_sum`, `education`, `experience`, `skills`) VALUES
 ('ffffff', '1ffffff', 'f', 'f@f', '123456', 'f', 'Snr_Level', '2222-11-11', 'gggggggggg', 'lllllllll', 'mmmmmmmmmmmm', 'nnnnnnnnnn', 'kkkkkkkkk'),
-('freelancer1', '111111', 'Freelancer One', 'f@f1', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'sales@kenstate.co.ke', 'Local developing site', 'web design'),
-('freelancer2', '111111', 'Freelancer Two', 'f@f2', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'sales@kenstate.co.ke', 'Local developing site', 'web design'),
-('freelancer3', '111111', 'Freelancer Three', 'f@f3', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'sales@kenstate.co.ke', 'Local developing site', 'web design'),
-('freelancer4', '111111', 'Freelancer Four', 'f@4', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'sales@kenstate.co.ke', 'Local developing site', 'web design'),
+('freelancer1', '111111', 'Freelancer One', 'f@f1', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'info@uasingishu.co.ke', 'Local developing site', 'web design'),
+('freelancer2', '111111', 'Freelancer Two', 'f@f2', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'info@uasingishu.co.ke', 'Local developing site', 'web design'),
+('freelancer3', '111111', 'Freelancer Three', 'f@f3', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'info@uasingishu.co.ke', 'Local developing site', 'web design'),
+('freelancer4', '111111', 'Freelancer Four', 'f@4', '123456', 'Raojan, Chittagong', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'info@uasingishu.co.ke', 'Local developing site', 'web design'),
 ('mmmmmm', '1mmmmmm', 'm', 'm@m', '123456', 'm', 'Entry_Level', '1999-11-11', '', '', '', '', ''),
 ('ssssss', '1ssssss', 'sharif', 's@s', '123456', 'ss', 'Entry_Level', '1999-11-11', 'web developer', 'Expert in web design', 'Cuet', 'Local developing site', 'web design'),
 ('tttttt', '1tttttt', 'Ttt ttt', 't@t', '123456', 'ttt', 'Entry_Level', '1999-11-11', '', '', '', '', '');
